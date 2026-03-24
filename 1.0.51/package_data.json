@@ -1,0 +1,71 @@
+{
+    "name": "0.edsql.pack1",
+    "version": "1.0.51",
+    "description": "\u4f60\u8bf4\u6211\u505a\u00ae",
+    "main": "src.ts",
+    "author": {
+        "name": "\u4f60\u8bf4\u6211\u505a\u00aeTEL15801580543"
+    },
+    "license": "MIT",
+    "scripts": {
+        "a": "cross-conf-env echo %npm_package_name% %npm_package_version%",
+        "bak": "chcp 65001 && ts-node -r tsconfig-paths/register index.ts",
+        "pro": "chcp 65001 && ts-node index.ts",
+        "dev": "yarn pro --NODE_ENV=development",
+        "\u80fd\u7528": "electron -r ts-node/register ./index.ts"
+    },
+    "config": {
+        "files": {
+            "index.js": "index.ts",
+            "icon.png": "icon.png"
+        },
+        "sqlOp": {
+            "host": "localhost",
+            "port": 3306,
+            "user": "root",
+            "password": "Db13520521413",
+            "database": "ed"
+        }
+    },
+    "devDependencies": {
+        "ts-node-dev": "^1.1.6",
+        "typescript": "4.2.4"
+    },
+    "dependencies": {
+        "electron": "^13.1.4"
+    },
+    "gitHead": "25f86a13174d287842c63e9c78c7cf8be35a67e9",
+    "_id": "0.edsql.pack1@1.0.51",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "lerna/4.0.0/node@v14.16.0+x64 (win32)",
+    "dist": {
+        "integrity": "sha512-6gUHnsyblIR6kUQ1XRPhTzTTfPl0N5nx43dcP7tepmDfKD1rI9MJL5S8zsyBUfL54Lo36i/27hbmsag08Z5EIA==",
+        "shasum": "64621c0ac6fd6c1e68024c061d931399ea9760cd",
+        "tarball": "https://registry.npmjs.org/0.edsql.pack1/-/0.edsql.pack1-1.0.51.tgz",
+        "fileCount": 7,
+        "unpackedSize": 11912,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg1wwwCRA9TVsSAnZWagAAk9AQAIQN0i4DtJdSrM5+1/0x\ncK4j2diIOZAp54PjyTvuf1DZGrXBYRfP/mqtG+SIJwj+MWW7U1as4OqCsHxc\nLIsE0i3zJwpmWoInwGj9vpGOpb80C7P8u+hjt0jdisYjOhjL6MfcmgFKVbot\nE5kDQfd1WkHKT6I9XDAfMeB67HHWUOUZp3NolO6GsmZoLOzriohpcW3KXnDK\nJ4l0ttgNwYRlaO3TI5KKLtITvUpwgWGVi37FFMDN+GTdHbS+38+kMs0tUdV7\n0MV8Hi3wkmm9FE9OFNFd3YIVC6f3EP2Ip3dzq5P0DIxZ1b955fkCDLngCWz7\n5zu6/Jim2ddPJlAlO6/MhiwFLWdWuB5cd/2vsPo3TMYmaJnYGbv04W6hrgSn\ncsM96pH3E1sfLwZD5xGssoYGbp9jo8Hfu44jCH9Rv7F6pneHMx7bAFZFbEIA\nzuVTojvcRR012GmxObWT/uytFHr7ucFyPVBhY2JLDgYDE+Q5TWwTSL/tZMkd\n4v0FFa8GvdPQoUqfJUKXCrrQI3Cg8PPgga2KGXieGmBwUwtYj6NlsM0LCMjm\nnGUmuTfuNZzghy7dzs86wLRA1r1BTjHtL0B0tdlp5MVw6IXSRhV+RqrVYQ2p\nYDtn/vuXA8+txSPmuEgamzXfAdF/mTCTDgZdjDc769SzBTcuxUK51CwjwaoZ\nKyme\r\n=7Hjp\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDDIO7c5V74qJ1D6X+1MSxK0968cSA6hKPNVOksx77kzgIhAPkn4MpkbL1PxDU3LYjmgRX/zGFyUbai7iIGEfMRuDHb"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kitchens",
+        "email": "kitchens@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kitchens",
+            "email": "kitchens@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0.edsql.pack1_1.0.51_1624706096169_0.08675039232309634"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,35 @@
+{
+    "name": "0-shadowenv",
+    "version": "0.0.1-security",
+    "description": "security holding package",
+    "repository": "npm/security-holder",
+    "_id": "0-shadowenv@0.0.1-security",
+    "_integrity": "sha512-xBehMFWPyqudFqsOmHIBggc+4ySYlafzRhtGf/Tvbse/Z1uet9lCq82hXEXjJiilFAJRQlZs2QYN+RjM/8ZyHw==",
+    "_resolved": "/tmp/tmp-8-HDzM5p85FzCc",
+    "_from": "file:/tmp/tmp-8-HDzM5p85FzCc",
+    "dist": {
+        "tarball": "https://registry.npmjs.org/0-shadowenv/-/0-shadowenv-0.0.1-security.tgz",
+        "integrity": "sha512-xBehMFWPyqudFqsOmHIBggc+4ySYlafzRhtGf/Tvbse/Z1uet9lCq82hXEXjJiilFAJRQlZs2QYN+RjM/8ZyHw==",
+        "shasum": "fcffd3c715ae82dc992f1fb2b1bbfed1d08883b2",
+        "fileCount": 2,
+        "unpackedSize": 428,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhudNXCRA9TVsSAnZWagAAyOsQAJDh7ImVUq3A0OtGXCE9\nKCnB3vsmHmSoGF5Ly3LduWxym9yAkx710x4kdMaEFj7VLWRZlYb9Ic9WQvRy\np7hI2UL0oYE/Z7zTS/KurF2UdCKiidD1Y0BpjjwJEsYm78hpN8yAwUoBbe82\n/0gxFy3MbZR+FTZksPLYVAHOsKhZ6P/30yUB33Zo2dDHK+NFBZrJxToXOT7z\n51WrIVfdfgebIv81UJ6Cvm6F+bpOeb7wcoTHh50gGxqver2ZfYiqZXWqvDqH\nEEPB5quhs+3Uj4cWYHjqklhAqhmcTwQGWDr4HZaUrYj9xUkrkx97scV+tTwf\nWcs/9ruyO1zXXiAsg3pNMC9/ukVjrbvzGYknOyOGSKZUYWFHQndSl7znO5zB\nUsL1nqLyD6UxMpgZ7gX/0Z1gWXlmC9sqtsSCxSuschKv2TPkEGrp+CE6wQrj\nq387THEPtivgDk9p/Zie25czBsEkjQOldDRIBop+DIwCMRXcinR/zu0IIPs0\nBICgyKmMEnO/OoBbV5mUTQYXZrkWe34aj+E3OumZe557wnvPS/jwGpgbUphB\n9FKN0CFkNpu/fX6ovXRVuJHH7XtvSH/tR3Wz0bZKbhVKJyXt5EVJFVaxqmPT\nLwfTLGcH7jxjLbEi3FVuRAgHJuoBdPT6FAzPIjxCokJtA5HednpU4a2vaHvK\nyakz\r\n=diHK\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDkz9+XBmJOIfOcSJI5cdnOdyyCapIQIwORmC9Sf9xNggIhAKhYoZpubOWKnavzV+dyauRBxPWAWW/QNbxX0nYG3xlo"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "npm",
+        "email": "npm@npmjs.com"
+    },
+    "directories": {},
+    "maintainers": [],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0-shadowenv_0.0.1-security_1632502711467_0.713091286472954"
+    },
+    "_hasShrinkwrap": false
+}

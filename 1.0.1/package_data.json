@@ -1,0 +1,49 @@
+{
+    "name": "001-mypackage",
+    "version": "1.0.1",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "node app.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "001-mypackage": "^1.0.0",
+        "axios": "^0.21.1"
+    },
+    "_id": "001-mypackage@1.0.1",
+    "_nodeVersion": "14.17.2",
+    "_npmVersion": "7.19.1",
+    "dist": {
+        "integrity": "sha512-SZkVYrF7w7i8Y7E9E20YvelCH2CY/pUsuR8T2lRDqBnqADH/NCW7rLHSFtV4PR/YBHfcmaVdeDCdFBL5KKY9Ng==",
+        "shasum": "79f492113da0ae7168b690df07f6de4f81f362db",
+        "tarball": "https://registry.npmjs.org/001-mypackage/-/001-mypackage-1.0.1.tgz",
+        "fileCount": 6,
+        "unpackedSize": 1492,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJg5qIuCRA9TVsSAnZWagAAptcP/R6+VllAHms5zoDRJOaJ\nMKggve5+JkCZsfR+PqWZTy+02sIxtYwq2aoKw3Kg/UsWYcG1VX6fVz7vVkaJ\nYUtfU7IE9Qc5+Osyjj2p9LCQECJvryQhZAlYv64GunCprpa2KSrZdiD4wKIX\nkluZ6M/bvBTVOmB0tO1eXhDYcsRCW+kl9rgWUAUm04vvqS2ZbMm/feB9tNEn\nh/P/sLw2FkJCeCNLNE2x4xBzH3v7+3Wh/AcIxF2xt7JK0M5UHcbjwNChTijH\nLwrLVMCU6f5VbFCwnNR6V3/Sj0LyQpuwpjMuEqtbhVCzLjYM7fnL4GiKJLUu\nrbAffxqSjolXGCXCS3BcmnNy0aiIsWaign4d7iVMixLBc7bz+WnQ1Fv46NLa\nbI9SXUP1/X3AKs1pBEPZBrR/WxmcQwyDAyElnOtwNRsVCHdiXpIvVSyZ8MUv\nmtUUUx1VLgmqqebYq9L/O8xWHcESH1aoQuxlMIRlR5qhWkUYx3v4rG5qTMP7\nkXDkcAITVKoge+eslSCs33NsPIC4RXAx0Smgn7/OvSPwi1rOhEZASyCVt1wZ\n4NNBuRGf0IOpUKM/4Q0j2Hb/bABGiysmbHvCI8uAxOLjrn0njDO4CXQ8xFk6\n0yPDm0YQA1z5THxf/BZAu8XOuib5GycP9N7eDMlP5D3maqQbBdrTZKKqxqUj\n/B5v\r\n=xt4j\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDwYGyQl9JFj4YYi83nhjl+HLajqAj532/0JuWxU1jFoAIhAOIUWAedieuRz25XfORktkD3BRbC2xhzs/0/KBn85vXx"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mengxiq",
+        "email": "1486073356@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mengxiq",
+            "email": "1486073356@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/001-mypackage_1.0.1_1625727533566_0.6058518815835499"
+    },
+    "_hasShrinkwrap": false
+}
